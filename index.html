@@ -88,6 +88,9 @@ nav a:hover,nav a:focus-visible{background:var(--paper);color:var(--teal)}
 .uyeler a:hover,.uyeler a:focus-visible{border-color:var(--teal);outline:none}
 .uyeler span{color:var(--teal);font-weight:700;font-size:15px}
 @media(max-width:700px){.uyeler{grid-template-columns:1fr}}
+.meslek{list-style:none;padding:0;margin:4px 0 1.2em;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;max-width:520px}
+.meslek li{display:grid;justify-items:center;gap:8px;text-align:center;font-weight:700;font-size:14px;line-height:1.3;color:var(--brown)}
+.meslek svg{width:64px;height:64px}
 /* about */
 .two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:center}
 @media(max-width:760px){.two{grid-template-columns:1fr}}
@@ -224,6 +227,11 @@ footer svg{width:72px;height:53px;--brown:var(--bg)}
    <p>Daydan Tarım, İzmir Torbalı’da tarım ve hayvancılığı bir arada yürüten bir aile işletmesidir.</p>
    <p>Daydan Tarım’ın temelleri 1954 yılında Avukat Şükrü Day tarafından atılmıştır. Avukatlık mesleğini bırakıp tarım ile ilgilenmeye başlamıştır. 1968 yılında tarım faaliyetlerine, damızlık piliç yetiştiriciliği ve kuluçkahane eklemiştir.</p>
    <p>Çiftliğimiz 1980 yılından itibaren Mehmet Sırrı Day tarafından yönetilmektedir. 1992 yılında büyükbaş hayvan besiciliğine başlandı. 2000 yılında ise milenyuma ayak uydurarak örnek modern süt çiftliklerinden birisi kuruldu.</p>
+   <ul class="meslek">
+    <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--teal)"/><g stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none"><path d="M32 14v34M22 48h20M16 22h32"/><path d="M16 22l-7 14h14z M48 22l-7 14h14z" stroke-linejoin="round"/></g><circle cx="32" cy="14" r="3" fill="#ffb71c"/><path d="M9 36a7 4 0 0 0 14 0z M41 36a7 4 0 0 0 14 0z" fill="#ffb71c"/></svg><span>Avukatlık</span></li>
+    <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--teal)"/><rect x="15" y="18" width="34" height="22" rx="3" fill="#fff"/><rect x="18" y="21" width="28" height="16" rx="1.5" fill="#0b4f49"/><path d="M11 44h42l-3 4H14z" fill="#fff"/><path d="M26 25l-4 4 4 4M38 25l4 4-4 4M34 24l-4 10" stroke="#ffb71c" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Bilgisayar Mühendisliği</span></li>
+    <li><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="var(--teal)"/><g transform="translate(26 30)"><path d="M0-13l3 0 1 4 4 2 4-2 2 2-2 4 2 4 4 1v3l-4 1-2 4 2 4-2 2-4-2-4 2-1 4h-3l-1-4-4-2-4 2-2-2 2-4-2-4-4-1v-3l4-1 2-4-2-4 2-2 4 2 4-2z" fill="#fff" transform="translate(-1.5 0)"/><circle cx="0" cy="1.5" r="5" fill="var(--teal)"/></g><path d="M38 46h14M41 46v-6M45 46v-10M49 46v-14" stroke="#ffb71c" stroke-width="3" stroke-linecap="round"/></svg><span>Endüstri Mühendisliği</span></li>
+   </ul>
    <p>Hayvanlarımızın yediği yemi kendi tarlalarımızda yetiştiriyor, bu sayede yemin kalitesini ekimden hasada kadar kendimiz takip ediyoruz.</p>
    <p>Odağımız: verimli bir şekilde <strong>çiğ süt</strong> üretmek ve sağlıklı, iyi bakılmış <strong>gebe düveler</strong> yetiştirip satmak.</p>
   </div>
